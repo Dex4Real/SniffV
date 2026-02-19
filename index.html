@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SniffV | Exclusive Membership</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: radial-gradient(circle at top, #0a0a0a, #000000);
+        color: white;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    header img {
+        width: 180px;
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+        color: #a855f7;
+    }
+
+    .login-box {
+        max-width: 400px;
+        margin: 40px auto;
+        padding: 30px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 0 25px rgba(168,85,247,0.2);
+    }
+
+    input {
+        width: 90%;
+        padding: 12px;
+        margin-top: 15px;
+        border-radius: 8px;
+        border: none;
+        background: #111;
+        color: white;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(90deg, #06b6d4, #a855f7);
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .content {
+        display: none;
+        padding: 40px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.05);
+        padding: 15px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 0 15px rgba(168,85,247,0.1);
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .card p {
+        margin-top: 10px;
+        font-size: 14px;
+        color: #ccc;
+    }
+
+    video {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #666;
+        font-size: 12px;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <img src="SniffV_logo_transparent.png" alt="SniffV Logo">
+    <h1>Private Members Club</h1>
+</header>
+
+<div class="login-box">
+    <h2>Enter Membership ID</h2>
+    <input type="text" id="memberID" placeholder="Membership ID">
+    <button onclick="login()">Access</button>
+</div>
+
+<div class="content" id="content">
+
+    <h2 style="text-align:center;">Available Collection</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x300" alt="">
+            <p>Premium Collection • R450</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x300" alt="">
+            <p>Exclusive Set • R650</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x300" alt="">
+            <p>VIP Selection • R900</p>
+        </div>
+
+    </div>
+
+    <h2 style="text-align:center; margin-top:50px;">Private Preview</h2>
+
+    <video controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+<footer>
+    SniffV © Exclusive Access Only
+</footer>
+
+<script>
+function login() {
+    let id = document.getElementById("memberID").value;
+
+    if(id.length > 3){
+        document.querySelector(".login-box").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("Invalid Membership ID");
+    }
+}
+</script>
+
+</body>
+</html>
